@@ -21,7 +21,7 @@ ENV/
 *.swo
 
 # Calibration images and output
-calibration_images/
+# calibration_images/
 output/
 
 # Jupyter Notebook
