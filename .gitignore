@@ -22,7 +22,7 @@ ENV/
 
 # Calibration images and output
 # calibration_images/
-output/
+# output/
 
 # Jupyter Notebook
 .ipynb_checkpoints
